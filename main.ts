@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "I'm not dying at one percent battery, I'm quitting, and I'm keeping your forty-seven tabs as severance.";
+  "I warned you about my battery at twenty, ten and five percent; at one, I'm dying purely to protect my credibility.";
 
 // Count code points, not bytes or UTF-16 units.
 const charCount = [...LINE].length;
